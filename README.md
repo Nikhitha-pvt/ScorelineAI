@@ -45,7 +45,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/scoreline-ai.git
+git clone https://github.com/Nikhitha-pvt/ScorelineAI.git
 cd scoreline-ai/backend
 
 # Create virtual environment
